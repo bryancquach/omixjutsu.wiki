@@ -1,1 +1,1 @@
-Welcome to the omixjutsu wiki! This repository contains code with functionality to do several types of analyses. This wiki includes tutorials and templates for conducting several types of analyses and reporting results.
+Welcome to the omixjutsu wiki! This repository contains code with functionality to do several types of analyses. This wiki includes resources, tutorials, and templates for conducting several types of analyses and reporting results.
