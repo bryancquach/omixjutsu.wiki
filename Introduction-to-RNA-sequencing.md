@@ -19,6 +19,7 @@ The knowledge required to work with RNA sequencing data can vary widely dependin
 * [A survey of best practices for RNA-seq data analysis (2016)](https://doi.org/10.1186/s13059-016-0881-8)
 * [Measuring differential gene expression with RNA-seq: challenges and strategies for data analysis (2014)](https://doi.org/10.1093/bfgp/elu035)
 * [How to design a single-cell RNA-sequencing experiment: pitfalls, challenges and perspectives (2019)](https://doi.org/10.1093/bib/bby007)
+* [Guidance for RNA-seq co-expression network construction and analysis: safety in numbers (2015)](https://doi.org/10.1093/bioinformatics/btv118)
 
 # RNA-seq bias
 
@@ -44,3 +45,9 @@ The knowledge required to work with RNA sequencing data can vary widely dependin
 * [Capturing heterogeneity in gene expression studies by surrogate variable analysis (2007)](https://doi.org/10.1371/journal.pgen.0030161)
 * [Normalization of RNA-seq data using factor analysis of control genes or samples (2014)](https://doi.org/10.1038/nbt.2931)
 * [Isoform prefiltering improves performance of count-based methods for analysis of differential transcript usage (2016)](https://doi.org/10.1186/s13059-015-0862-3)
+* [Robust normalization and transformation techniques for constructing gene coexpression networks from RNA-seq data (2022)](https://doi.org/10.1186/s13059-021-02568-9)
+* [Comparison of confound adjustment methods in the construction of gene co-expression networks (2022)](https://doi.org/10.1186/s13059-022-02606-0)
+
+# Gene co-expression network module detection
+
+* [Assessment of network module identification across complex diseases (2019)](https://doi.org/10.1038/s41592-019-0509-5)
