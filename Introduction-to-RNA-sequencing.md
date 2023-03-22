@@ -51,3 +51,4 @@ The knowledge required to work with RNA sequencing data can vary widely dependin
 # Gene co-expression network module detection
 
 * [Assessment of network module identification across complex diseases (2019)](https://doi.org/10.1038/s41592-019-0509-5)
+* [Exploiting single-cell expression to characterize co-expression replicability (2016)](https://doi.org/10.1186/s13059-016-0964-6)
