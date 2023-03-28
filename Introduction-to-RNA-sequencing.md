@@ -23,6 +23,7 @@ The knowledge required to work with RNA sequencing data can vary widely dependin
 * [A comprehensive assessment of RNA-seq protocols for degraded and low-quantity samples (2017)](https://doi.org/10.1186/s12864-017-3827-y)
 * [Influence of RNA extraction methods and library selection schemes on RNA-seq data (2014)](https://doi.org/10.1186/1471-2164-15-675)
 * [Comparison of RNA isolation methods on RNA-Seq: implications for differential expression and meta-analyses (2020)](https://doi.org/10.1186/s12864-020-6673-2)
+* [Multiple freeze-thaw cycles lead to a loss of consistency in poly(A)-enriched RNA sequencing (2021)](https://doi.org/10.1186/s12864-021-07381-z)
 
 # RNA-seq bias
 
