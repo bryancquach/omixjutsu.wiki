@@ -45,6 +45,7 @@ The knowledge required to work with RNA sequencing data can vary widely dependin
 
 * [Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions (2018)](https://doi.org/10.1093/bib/bbx008)
 * [Detecting and correcting systematic variation in large-scale RNA sequencing data (2014)](https://doi.org/10.1038/nbt.3000)
+* [DegNorm: normalization of generalized transcript degradation improves accuracy in RNA-seq analysis (2019)](https://doi.org/10.1186/s13059-019-1682-7)
 * [Gene ontology analysis for RNA-seq: accounting for selection bias (2010)](https://doi.org/10.1186/gb-2010-11-2-r14)
 * [Gene set analysis controlling for length bias in RNA-seq experiments (2017)](https://doi.org/10.1186/s13040-017-0125-9)
 * [Capturing heterogeneity in gene expression studies by surrogate variable analysis (2007)](https://doi.org/10.1371/journal.pgen.0030161)
