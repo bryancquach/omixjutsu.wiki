@@ -21,6 +21,8 @@ The knowledge required to work with RNA sequencing data can vary widely dependin
 * [How to design a single-cell RNA-sequencing experiment: pitfalls, challenges and perspectives (2019)](https://doi.org/10.1093/bib/bby007)
 * [Guidance for RNA-seq co-expression network construction and analysis: safety in numbers (2015)](https://doi.org/10.1093/bioinformatics/btv118)
 * [A comprehensive assessment of RNA-seq protocols for degraded and low-quantity samples (2017)](https://doi.org/10.1186/s12864-017-3827-y)
+* [Influence of RNA extraction methods and library selection schemes on RNA-seq data (2014)](https://doi.org/10.1186/1471-2164-15-675)
+* [Comparison of RNA isolation methods on RNA-Seq: implications for differential expression and meta-analyses (2020)](https://doi.org/10.1186/s12864-020-6673-2)
 
 # RNA-seq bias
 
@@ -41,6 +43,7 @@ The knowledge required to work with RNA sequencing data can vary widely dependin
 # RNA-seq data normalization and bias correction
 
 * [Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions (2018)](https://doi.org/10.1093/bib/bbx008)
+* [Detecting and correcting systematic variation in large-scale RNA sequencing data (2014)](https://doi.org/10.1038/nbt.3000)
 * [Gene ontology analysis for RNA-seq: accounting for selection bias (2010)](https://doi.org/10.1186/gb-2010-11-2-r14)
 * [Gene set analysis controlling for length bias in RNA-seq experiments (2017)](https://doi.org/10.1186/s13040-017-0125-9)
 * [Capturing heterogeneity in gene expression studies by surrogate variable analysis (2007)](https://doi.org/10.1371/journal.pgen.0030161)
